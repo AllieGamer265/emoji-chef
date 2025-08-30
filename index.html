@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Chef</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="main-menu">
+        <h1>Emoji Chef</h1>
+        <div id="streak-display">
+            <h3>Racha de Niveles</h3>
+            <div id="streak-counter">🔥 Racha: 0</div>
+        </div>
+        <button id="free-mode-btn">Modo Libre</button>
+        <button id="adventure-mode-btn">Modo Aventura</button>
+        <button id="how-to-play-btn">Cómo Jugar</button>
+        <button id="reset-progress-btn" class="secondary-btn">Reiniciar Progreso</button>
+    </div>
+
+    <div id="game-wrapper" class="hidden">
+        <div id="level-display"></div>
+        <div class="game-container">
+            <div id="pantry" class="pantry">
+                <h2>Despensa</h2>
+                <div class="emoji-list">
+                    <!-- Emojis will be inserted here by JS -->
+                </div>
+            </div>
+            <div id="pot-area" class="pot-area">
+                <h2>Olla</h2>
+                <div id="pot" class="pot"></div>
+                <button id="cook-btn">Cocinar</button>
+                <button id="clear-btn">Limpiar</button>
+            </div>
+            <div id="result-area" class="result-area">
+                <h2>Resultado</h2>
+                <div id="result" class="result"></div>
+            </div>
+        </div>
+        <div id="recipe-book-area" class="recipe-book-area">
+            <button id="recipe-book-btn">Libro de Recetas</button>
+            <button id="back-to-menu-btn">Volver al Menú</button>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div id="recipe-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-recipe-btn" class="close-btn">&times;</span>
+            <h2>Recetas Descubiertas</h2>
+            <ul id="discovered-recipes"></ul>
+        </div>
+    </div>
+
+    <div id="how-to-play-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-how-to-play-btn" class="close-btn">&times;</span>
+            <h2>Descripción del Juego: Emoji Chef 🍳</h2>
+            <p>¡Bienvenido a Emoji Chef, el juego de cocina donde tú eres el maestro culinario y los emojis son tus ingredientes! El objetivo es simple y divertido: combina diferentes emojis de ingredientes en la olla mágica para descubrir y crear docenas de recetas deliciosas.</p>
+            <h3>Modos de Juego</h3>
+            <h4>1. Modo Aventura 🗺️</h4>
+            <p>Si te gustan los retos y la progresión, este es tu modo. Avanzarás a través de una serie de niveles, cada uno con un objetivo (un plato específico que debes cocinar) y una selección limitada de ingredientes. Deberás usar tu ingenio para crear el plato correcto, superar el nivel y desbloquear nuevos ingredientes para el siguiente reto.</p>
+            <h4>2. Modo Libre 🧑‍🍳</h4>
+            <p>Si prefieres la creatividad sin límites, el Modo Libre es para ti. Tienes acceso a todos los ingredientes del juego desde el principio. Tu misión es experimentar libremente, descubrir todas las recetas posibles y llenar tu Libro de Recetas. Es el modo perfecto para relajarse y simplemente disfrutar del placer de la cocina emoji.</p>
+            <h3>¿Cómo se Juega?</h3>
+            <ul>
+                <li><strong>Elige tu Modo:</strong> En el menú principal, selecciona si quieres jugar el Modo Aventura o el Modo Libre.</li>
+                <li><strong>Arrastra Ingredientes:</strong> Haz clic en un emoji de la "Despensa" y, sin soltar, arrástralo hasta la "Olla".</li>
+                <li><strong>Pulsa "Cocinar":</strong> Una vez que tengas los ingredientes que crees correctos en la olla, pulsa el botón "Cocinar".</li>
+                <li><strong>Observa el Resultado:</strong> Si tu combinación es una receta válida, ¡aparecerá el plato resultante! Si te equivocas, obtendrás un resultado... no muy apetitoso (🤢).</li>
+                <li><strong>Limpia y Repite:</strong> Usa el botón "Limpiar" para vaciar la olla y probar una nueva combinación.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
